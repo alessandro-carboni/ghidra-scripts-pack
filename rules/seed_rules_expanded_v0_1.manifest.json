@@ -1,0 +1,120 @@
+{
+  "profile": "osgf.seed-rules-expanded/0.1.0",
+  "rule_schema": "0.4.0",
+  "baseline_count": 42,
+  "added_count": 80,
+  "sha256": "fea71a9ae31f7c50d4d41fdabccde0e52098f46fae7ef324dbed3ce79b6f9f81",
+  "normalization": "Exact Typed Graph normalized_name, case sensitive. CreateFileA and CreateFileW are normalized upstream to CreateFile. Select other documented ANSI and Unicode forms explicitly where present.",
+  "taxonomy": {
+    "file_io": {
+      "family": "call_visibility",
+      "source": "https://learn.microsoft.com/en-us/windows/win32/fileio/file-management-functions",
+      "apis": [
+        "CreateFile",
+        "ReadFile",
+        "WriteFile",
+        "FlushFileBuffers",
+        "SetFilePointerEx",
+        "GetFileSizeEx",
+        "GetFileInformationByHandle",
+        "GetFileAttributesA",
+        "GetFileAttributesW",
+        "GetFileAttributesExA",
+        "GetFileAttributesExW",
+        "FindFirstFileA",
+        "FindFirstFileW",
+        "FindNextFileA",
+        "FindNextFileW",
+        "FindClose",
+        "CopyFileA",
+        "CopyFileW",
+        "MoveFileExA",
+        "MoveFileExW",
+        "CloseHandle"
+      ]
+    },
+    "process_information": {
+      "family": "process_interaction",
+      "source": "https://learn.microsoft.com/en-us/windows/win32/api/_psapi/",
+      "apis": [
+        "EnumProcesses",
+        "K32EnumProcesses",
+        "EnumProcessModules",
+        "K32EnumProcessModules",
+        "GetProcessMemoryInfo",
+        "K32GetProcessMemoryInfo",
+        "GetProcessImageFileNameA",
+        "GetProcessImageFileNameW",
+        "K32GetProcessImageFileNameA",
+        "K32GetProcessImageFileNameW",
+        "GetCurrentProcess",
+        "GetCurrentProcessId",
+        "GetProcessId",
+        "GetExitCodeProcess",
+        "QueryFullProcessImageNameA",
+        "QueryFullProcessImageNameW"
+      ]
+    },
+    "module_resources": {
+      "family": "call_visibility",
+      "source": "https://learn.microsoft.com/en-us/windows/win32/menurc/resources-functions",
+      "apis": [
+        "FindResourceA",
+        "FindResourceW",
+        "FindResourceExA",
+        "FindResourceExW",
+        "LoadResource",
+        "LockResource",
+        "SizeofResource",
+        "LoadStringA",
+        "LoadStringW",
+        "GetModuleHandleA",
+        "GetModuleHandleW",
+        "GetModuleHandleExA",
+        "GetModuleHandleExW"
+      ]
+    },
+    "socket_io": {
+      "family": "networking",
+      "source": "https://learn.microsoft.com/en-us/windows/win32/api/winsock/",
+      "apis": [
+        "bind",
+        "listen",
+        "accept",
+        "shutdown",
+        "closesocket",
+        "sendto",
+        "recvfrom",
+        "getsockname",
+        "getpeername",
+        "setsockopt",
+        "getsockopt",
+        "select",
+        "getaddrinfo",
+        "freeaddrinfo",
+        "WSAGetLastError",
+        "WSACleanup"
+      ]
+    },
+    "memory": {
+      "family": "memory_management",
+      "source": "https://learn.microsoft.com/en-us/windows/win32/api/heapapi/",
+      "apis": [
+        "GetProcessHeap",
+        "HeapAlloc",
+        "HeapReAlloc",
+        "HeapFree",
+        "HeapSize",
+        "HeapCreate",
+        "HeapDestroy",
+        "VirtualFree",
+        "VirtualQuery",
+        "CreateFileMappingA",
+        "CreateFileMappingW",
+        "MapViewOfFile",
+        "UnmapViewOfFile",
+        "FlushViewOfFile"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1103 @@
+{
+  "schema_version": "0.4.0",
+  "rules": [
+    {
+      "id": "api.virtualalloc",
+      "type": "api",
+      "match": {
+        "normalized_name": "VirtualAlloc"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.virtualallocex",
+      "type": "api",
+      "match": {
+        "normalized_name": "VirtualAllocEx"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.virtualprotect",
+      "type": "api",
+      "match": {
+        "normalized_name": "VirtualProtect"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.virtualprotectex",
+      "type": "api",
+      "match": {
+        "normalized_name": "VirtualProtectEx"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.openprocess",
+      "type": "api",
+      "match": {
+        "normalized_name": "OpenProcess"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.writeprocessmemory",
+      "type": "api",
+      "match": {
+        "normalized_name": "WriteProcessMemory"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_memory_access"
+    },
+    {
+      "id": "api.ntwritevirtualmemory",
+      "type": "api",
+      "match": {
+        "normalized_name": "NtWriteVirtualMemory"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_memory_access"
+    },
+    {
+      "id": "api.createremotethread",
+      "type": "api",
+      "match": {
+        "normalized_name": "CreateRemoteThread"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "thread_execution"
+    },
+    {
+      "id": "api.createremotethreadex",
+      "type": "api",
+      "match": {
+        "normalized_name": "CreateRemoteThreadEx"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "thread_execution"
+    },
+    {
+      "id": "api.ntcreatethreadex",
+      "type": "api",
+      "match": {
+        "normalized_name": "NtCreateThreadEx"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "thread_execution"
+    },
+    {
+      "id": "api.getprocaddress",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetProcAddress"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "dynamic_api_resolution"
+    },
+    {
+      "id": "api.loadlibrary",
+      "type": "api",
+      "match": {
+        "normalized_name": "LoadLibrary"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "dynamic_api_resolution"
+    },
+    {
+      "id": "api.loadlibraryexa",
+      "type": "api",
+      "match": {
+        "normalized_name": "LoadLibraryExA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "dynamic_api_resolution"
+    },
+    {
+      "id": "api.loadlibraryexw",
+      "type": "api",
+      "match": {
+        "normalized_name": "LoadLibraryExW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "dynamic_api_resolution"
+    },
+    {
+      "id": "api.regcreatekeyex",
+      "type": "api",
+      "match": {
+        "normalized_name": "RegCreateKeyEx"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "registry_interaction"
+    },
+    {
+      "id": "api.regsetvalueex",
+      "type": "api",
+      "match": {
+        "normalized_name": "RegSetValueEx"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "registry_interaction"
+    },
+    {
+      "id": "api.regopenkeyex",
+      "type": "api",
+      "match": {
+        "normalized_name": "RegOpenKeyEx"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "registry_interaction"
+    },
+    {
+      "id": "api.socket",
+      "type": "api",
+      "match": {
+        "normalized_name": "socket"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.connect",
+      "type": "api",
+      "match": {
+        "normalized_name": "connect"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.send",
+      "type": "api",
+      "match": {
+        "normalized_name": "send"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.recv",
+      "type": "api",
+      "match": {
+        "normalized_name": "recv"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.wsastartup",
+      "type": "api",
+      "match": {
+        "normalized_name": "WSAStartup"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.winhttpopen",
+      "type": "api",
+      "match": {
+        "normalized_name": "WinHttpOpen"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.winhttpconnect",
+      "type": "api",
+      "match": {
+        "normalized_name": "WinHttpConnect"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.winhttpsendrequest",
+      "type": "api",
+      "match": {
+        "normalized_name": "WinHttpSendRequest"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.internetopenurl",
+      "type": "api",
+      "match": {
+        "normalized_name": "InternetOpenUrl"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.internetreadfile",
+      "type": "api",
+      "match": {
+        "normalized_name": "InternetReadFile"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.urldownloadtofile",
+      "type": "api",
+      "match": {
+        "normalized_name": "URLDownloadToFile"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.isdebuggerpresent",
+      "type": "api",
+      "match": {
+        "normalized_name": "IsDebuggerPresent"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "anti_analysis"
+    },
+    {
+      "id": "api.checkremotedebuggerpresent",
+      "type": "api",
+      "match": {
+        "normalized_name": "CheckRemoteDebuggerPresent"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "anti_analysis"
+    },
+    {
+      "id": "api.outputdebugstring",
+      "type": "api",
+      "match": {
+        "normalized_name": "OutputDebugString"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "anti_analysis"
+    },
+    {
+      "id": "string_category.powershell",
+      "type": "string_category",
+      "match": {
+        "category": "powershell"
+      },
+      "reason_template": "Function references string categorized as {category}",
+      "family": "command_execution"
+    },
+    {
+      "id": "string_category.shell_command",
+      "type": "string_category",
+      "match": {
+        "category": "shell_command"
+      },
+      "reason_template": "Function references string categorized as {category}",
+      "family": "command_execution"
+    },
+    {
+      "id": "string_category.registry_path",
+      "type": "string_category",
+      "match": {
+        "category": "registry_path"
+      },
+      "reason_template": "Function references string categorized as {category}",
+      "family": "registry_interaction"
+    },
+    {
+      "id": "string_category.url",
+      "type": "string_category",
+      "match": {
+        "category": "url"
+      },
+      "reason_template": "Function references string categorized as {category}",
+      "family": "networking"
+    },
+    {
+      "id": "string_category.debugger_name",
+      "type": "string_category",
+      "match": {
+        "category": "debugger_name"
+      },
+      "reason_template": "Function references string categorized as {category}",
+      "family": "anti_analysis"
+    },
+    {
+      "id": "string_category.vm_indicator",
+      "type": "string_category",
+      "match": {
+        "category": "vm_indicator"
+      },
+      "reason_template": "Function references string categorized as {category}",
+      "family": "anti_analysis"
+    },
+    {
+      "id": "constant_category.memory_protection",
+      "type": "constant_category",
+      "match": {
+        "category": "memory_protection"
+      },
+      "reason_template": "Function uses constant evidence from category {category}",
+      "family": "memory_management"
+    },
+    {
+      "id": "constant_category.allocation_flags",
+      "type": "constant_category",
+      "match": {
+        "category": "allocation_flags"
+      },
+      "reason_template": "Function uses constant evidence from category {category}",
+      "family": "memory_management"
+    },
+    {
+      "id": "constant_category.process_rights",
+      "type": "constant_category",
+      "match": {
+        "category": "process_rights"
+      },
+      "reason_template": "Function uses constant evidence from category {category}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "constant_category.registry_flags",
+      "type": "constant_category",
+      "match": {
+        "category": "registry_flags"
+      },
+      "reason_template": "Function uses constant evidence from category {category}",
+      "family": "registry_interaction"
+    },
+    {
+      "id": "section_property.suspicious",
+      "type": "section_property",
+      "match": {
+        "suspicious": true
+      },
+      "reason_template": "Function belongs to suspicious section {section_name}",
+      "family": "section_context"
+    },
+    {
+      "id": "api.createfile",
+      "type": "api",
+      "match": {
+        "normalized_name": "CreateFile"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.readfile",
+      "type": "api",
+      "match": {
+        "normalized_name": "ReadFile"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.writefile",
+      "type": "api",
+      "match": {
+        "normalized_name": "WriteFile"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.flushfilebuffers",
+      "type": "api",
+      "match": {
+        "normalized_name": "FlushFileBuffers"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.setfilepointerex",
+      "type": "api",
+      "match": {
+        "normalized_name": "SetFilePointerEx"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.getfilesizeex",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetFileSizeEx"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.getfileinformationbyhandle",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetFileInformationByHandle"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.getfileattributesa",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetFileAttributesA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.getfileattributesw",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetFileAttributesW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.getfileattributesexa",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetFileAttributesExA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.getfileattributesexw",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetFileAttributesExW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.findfirstfilea",
+      "type": "api",
+      "match": {
+        "normalized_name": "FindFirstFileA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.findfirstfilew",
+      "type": "api",
+      "match": {
+        "normalized_name": "FindFirstFileW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.findnextfilea",
+      "type": "api",
+      "match": {
+        "normalized_name": "FindNextFileA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.findnextfilew",
+      "type": "api",
+      "match": {
+        "normalized_name": "FindNextFileW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.findclose",
+      "type": "api",
+      "match": {
+        "normalized_name": "FindClose"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.copyfilea",
+      "type": "api",
+      "match": {
+        "normalized_name": "CopyFileA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.copyfilew",
+      "type": "api",
+      "match": {
+        "normalized_name": "CopyFileW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.movefileexa",
+      "type": "api",
+      "match": {
+        "normalized_name": "MoveFileExA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.movefileexw",
+      "type": "api",
+      "match": {
+        "normalized_name": "MoveFileExW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.closehandle",
+      "type": "api",
+      "match": {
+        "normalized_name": "CloseHandle"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.enumprocesses",
+      "type": "api",
+      "match": {
+        "normalized_name": "EnumProcesses"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.k32enumprocesses",
+      "type": "api",
+      "match": {
+        "normalized_name": "K32EnumProcesses"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.enumprocessmodules",
+      "type": "api",
+      "match": {
+        "normalized_name": "EnumProcessModules"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.k32enumprocessmodules",
+      "type": "api",
+      "match": {
+        "normalized_name": "K32EnumProcessModules"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.getprocessmemoryinfo",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetProcessMemoryInfo"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.k32getprocessmemoryinfo",
+      "type": "api",
+      "match": {
+        "normalized_name": "K32GetProcessMemoryInfo"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.getprocessimagefilenamea",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetProcessImageFileNameA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.getprocessimagefilenamew",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetProcessImageFileNameW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.k32getprocessimagefilenamea",
+      "type": "api",
+      "match": {
+        "normalized_name": "K32GetProcessImageFileNameA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.k32getprocessimagefilenamew",
+      "type": "api",
+      "match": {
+        "normalized_name": "K32GetProcessImageFileNameW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.getcurrentprocess",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetCurrentProcess"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.getcurrentprocessid",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetCurrentProcessId"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.getprocessid",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetProcessId"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.getexitcodeprocess",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetExitCodeProcess"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.queryfullprocessimagenamea",
+      "type": "api",
+      "match": {
+        "normalized_name": "QueryFullProcessImageNameA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.queryfullprocessimagenamew",
+      "type": "api",
+      "match": {
+        "normalized_name": "QueryFullProcessImageNameW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "process_interaction"
+    },
+    {
+      "id": "api.findresourcea",
+      "type": "api",
+      "match": {
+        "normalized_name": "FindResourceA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.findresourcew",
+      "type": "api",
+      "match": {
+        "normalized_name": "FindResourceW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.findresourceexa",
+      "type": "api",
+      "match": {
+        "normalized_name": "FindResourceExA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.findresourceexw",
+      "type": "api",
+      "match": {
+        "normalized_name": "FindResourceExW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.loadresource",
+      "type": "api",
+      "match": {
+        "normalized_name": "LoadResource"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.lockresource",
+      "type": "api",
+      "match": {
+        "normalized_name": "LockResource"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.sizeofresource",
+      "type": "api",
+      "match": {
+        "normalized_name": "SizeofResource"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.loadstringa",
+      "type": "api",
+      "match": {
+        "normalized_name": "LoadStringA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.loadstringw",
+      "type": "api",
+      "match": {
+        "normalized_name": "LoadStringW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.getmodulehandlea",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetModuleHandleA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.getmodulehandlew",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetModuleHandleW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.getmodulehandleexa",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetModuleHandleExA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.getmodulehandleexw",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetModuleHandleExW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "call_visibility"
+    },
+    {
+      "id": "api.bind",
+      "type": "api",
+      "match": {
+        "normalized_name": "bind"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.listen",
+      "type": "api",
+      "match": {
+        "normalized_name": "listen"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.accept",
+      "type": "api",
+      "match": {
+        "normalized_name": "accept"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.shutdown",
+      "type": "api",
+      "match": {
+        "normalized_name": "shutdown"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.closesocket",
+      "type": "api",
+      "match": {
+        "normalized_name": "closesocket"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.sendto",
+      "type": "api",
+      "match": {
+        "normalized_name": "sendto"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.recvfrom",
+      "type": "api",
+      "match": {
+        "normalized_name": "recvfrom"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.getsockname",
+      "type": "api",
+      "match": {
+        "normalized_name": "getsockname"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.getpeername",
+      "type": "api",
+      "match": {
+        "normalized_name": "getpeername"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.setsockopt",
+      "type": "api",
+      "match": {
+        "normalized_name": "setsockopt"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.getsockopt",
+      "type": "api",
+      "match": {
+        "normalized_name": "getsockopt"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.select",
+      "type": "api",
+      "match": {
+        "normalized_name": "select"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.getaddrinfo",
+      "type": "api",
+      "match": {
+        "normalized_name": "getaddrinfo"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.freeaddrinfo",
+      "type": "api",
+      "match": {
+        "normalized_name": "freeaddrinfo"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.wsagetlasterror",
+      "type": "api",
+      "match": {
+        "normalized_name": "WSAGetLastError"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.wsacleanup",
+      "type": "api",
+      "match": {
+        "normalized_name": "WSACleanup"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "networking"
+    },
+    {
+      "id": "api.getprocessheap",
+      "type": "api",
+      "match": {
+        "normalized_name": "GetProcessHeap"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.heapalloc",
+      "type": "api",
+      "match": {
+        "normalized_name": "HeapAlloc"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.heaprealloc",
+      "type": "api",
+      "match": {
+        "normalized_name": "HeapReAlloc"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.heapfree",
+      "type": "api",
+      "match": {
+        "normalized_name": "HeapFree"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.heapsize",
+      "type": "api",
+      "match": {
+        "normalized_name": "HeapSize"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.heapcreate",
+      "type": "api",
+      "match": {
+        "normalized_name": "HeapCreate"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.heapdestroy",
+      "type": "api",
+      "match": {
+        "normalized_name": "HeapDestroy"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.virtualfree",
+      "type": "api",
+      "match": {
+        "normalized_name": "VirtualFree"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.virtualquery",
+      "type": "api",
+      "match": {
+        "normalized_name": "VirtualQuery"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.createfilemappinga",
+      "type": "api",
+      "match": {
+        "normalized_name": "CreateFileMappingA"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.createfilemappingw",
+      "type": "api",
+      "match": {
+        "normalized_name": "CreateFileMappingW"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.mapviewoffile",
+      "type": "api",
+      "match": {
+        "normalized_name": "MapViewOfFile"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.unmapviewoffile",
+      "type": "api",
+      "match": {
+        "normalized_name": "UnmapViewOfFile"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    },
+    {
+      "id": "api.flushviewoffile",
+      "type": "api",
+      "match": {
+        "normalized_name": "FlushViewOfFile"
+      },
+      "reason_template": "Function calls API {normalized_name}",
+      "family": "memory_management"
+    }
+  ]
+}
