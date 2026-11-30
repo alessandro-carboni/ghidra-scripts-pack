@@ -63,7 +63,7 @@ fn api_candidates(graph: &TypedGraph) -> Result<(Vec<SeedCandidate>, Vec<&GraphE
         }
         if properties
             .get("occurrences")
-            .is_some_and(|value| !value.as_u64().is_some_and(|count| count > 0))
+            .is_some_and(|value| value.as_u64().is_none_or(|count| count == 0))
         {
             return Err("invalid calls_api occurrence count".into());
         }
